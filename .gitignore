@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+coffee.db
+.votes_check_marker
